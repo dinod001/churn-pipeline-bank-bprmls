@@ -104,7 +104,7 @@ def check_data_types(df):
     # Categorical columns
     for col in ['Geography', 'Gender']:
         if col in df.columns:
-            if df[col].dtype != 'object':
+            if not pd.api.types.is_string_dtype(df[col]):
                 issues.append(f"{col} should be string/object, got {df[col].dtype}")
     
     if issues:
@@ -400,4 +400,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
