@@ -46,7 +46,7 @@ moto[boto3]>=4.2.0
 
 # Development Tools
 jupyter>=1.0.0
-ipykernel>=6.0.0
+ipykernel>=6.31.0
 black>=22.0.0
 flake8>=5.0.0
 
