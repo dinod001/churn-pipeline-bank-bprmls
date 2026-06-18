@@ -52,7 +52,7 @@ flake8>=5.0.0
 
 # AWS S3 Integration
 boto3>=1.28.0
-botocore>=1.31.0
+botocore>=1.42.97
 
 # Database Clients (for RDS visualization)
 psycopg2-binary>=2.9.0
